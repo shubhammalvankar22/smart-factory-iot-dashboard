@@ -1,0 +1,10 @@
+{
+  "fan": 0,
+  "conveyor": 0,
+  "light": 0,
+  "plug": 0,
+  "sensor": {
+    "temperature": 0,
+    "humidity": 0
+  }
+}
